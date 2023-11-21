@@ -1,1 +1,3 @@
-Welcome to the QGIS-plugin wiki!
+# Welcome to the QGIS-plugin wiki!
+
+Som general info!!
