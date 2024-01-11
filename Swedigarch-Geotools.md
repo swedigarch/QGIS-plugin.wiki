@@ -8,4 +8,4 @@ The Swedigarch Geotools has been developed by Uppsala University, Sweden, in col
 
 More information about access to archaeological information and the Swedish National Infrastructure for Digital Archaeology: https://swedigarch.se/
 
-![SVEDIGARK_Logg](https://github.com/swedigarch/QGIS-plugin/assets/10420322/912f6c1b-99fc-4fc4-a4b4-883d160fe644)
+![SVEDIGARK_Logg](https://github.com/swedigarch/QGIS-plugin/assets/10420322/82813e2d-3771-4dfe-8e5e-f72e22539593)
