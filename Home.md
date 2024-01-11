@@ -9,3 +9,5 @@ The plugin is available for installation directly in QGIS through the Plugins Ma
 The Swedigarch Geotools has been developed by Uppsala University, Sweden, in collaboration with the Intrasis unit at the Archaeologists, National Historical Museums, Sweden. Technical development by Sweco Sweden. Financial support for the development through the project Urdar (Riksbankens Jubileumsfond, In19-0135:1), Riksantikvarieämbetets forsknings och utvecklingsmedel (FoU 2021-2703) and through the national infrastructure for Swedish archaeology, Swedigarch (Swedish Research Council, 2021-00161).
 
 More information about access to archaeological information and the Swedish National Infrastructure for Digital Archaeology: https://swedigarch.se/
+
+![SVEDIGARK_Logg](https://github.com/swedigarch/QGIS-plugin/assets/10420322/912f6c1b-99fc-4fc4-a4b4-883d160fe644)
