@@ -1,3 +1,5 @@
+## Swedigarch Geotools
+
 Swedigarch Geootols is a plugin for QGIS to work with data from the program [Intrasis](https://www.intrasis.com/), used for documenting archaeological excavations. The plugin has functions to connect to a Posgres/PostGIS server for an Intrasis instance to (bulk) export data as GeoPackage and/or CSV format. The plugin also has functions to work with analysis of the GPKG exported databases. You can efficiently extract information in different ways, including related attributes, and explore the hierarchical structure of related objects.
 
 The export functions are thus only relevant if you have a Postgres server for Intrasis, but the analysis functions are relevant to anyone with access to GPKG exports from Intrasis. A Geoserver with such data from Swedish excavations will be available shortly [and linked from here].
