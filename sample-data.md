@@ -1,0 +1,2 @@
+Intrasis geopackage sample data [gpkg](https://github.com/swedigarch/QGIS-plugin/wiki/sampledata/uv2010041.gpkg)
+Intrasis csv sample data [csv](https://github.com/swedigarch/QGIS-plugin/wiki/sampledata/uv2010041.csv)
