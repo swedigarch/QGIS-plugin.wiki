@@ -1,5 +1,11 @@
 The function allows to connect to an instance of a Postgres/PostGIS server with Intrasis data that you have access to from (or on) your system. If you have connections set up since before to a PostGIS server in the QGIS DB Manager you can select these directly from the button _Select connection_ [1]. Otherwise, you can enter host address and credentials from the _Connect_ button [2].
 
+The credentials are the same as when you create a database from 'Intrasis database administrator' ie. the user **posgres** and its password and the name of the databaseserver. The default port number is 5432 and it is true in most intrasis installations.
+
+![image](https://github.com/swedigarch/QGIS-plugin/assets/110458080/93264a8c-0e5c-41c8-bdef-81b4131782a6)
+
+
+
 When you are connected, available databases are shown in the upper window. You can filter on database name in the top section [3], _Select all databases_ [4] or interactively select databases in the window [5]. After selection, click _Add_ [6] to move the selection to the lower window for export. You can also _Remove_ databases from there [7]. Browse to the _Export catalog_ on your system to set the output location [8].
 
 Default is to export as GPKG. If you also want to _Export CSV_, then check the box [9]. If you have previously exported GPKG to can check the box [10] to overwrite these without prompting. Click _Run Export_ [11] when you are ready.
